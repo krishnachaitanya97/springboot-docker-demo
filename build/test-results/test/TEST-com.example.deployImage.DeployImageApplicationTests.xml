@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.deployImage.DeployImageApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-09-27T16:22:15.906Z" hostname="Egens-MacBook-Pro.local" time="0.586">
+  <properties/>
+  <testcase name="contextLoads()" classname="com.example.deployImage.DeployImageApplicationTests" time="0.586"/>
+  <system-out><![CDATA[11:22:14.383 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.deployImage.DeployImageApplicationTests]: DeployImageApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+11:22:14.482 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.deployImage.DeployImageApplication for test class com.example.deployImage.DeployImageApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.6)
+
+2025-09-27T11:22:14.960-05:00  INFO 13966 --- [deployImage] [    Test worker] c.e.d.DeployImageApplicationTests        : Starting DeployImageApplicationTests using Java 17.0.16 with PID 13966 (started by krishna in /Users/krishna/practiceApps/deployImage)
+2025-09-27T11:22:14.961-05:00  INFO 13966 --- [deployImage] [    Test worker] c.e.d.DeployImageApplicationTests        : No active profile set, falling back to 1 default profile: "default"
+2025-09-27T11:22:15.895-05:00  INFO 13966 --- [deployImage] [    Test worker] c.e.d.DeployImageApplicationTests        : Started DeployImageApplicationTests in 1.258 seconds (process running for 2.424)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
